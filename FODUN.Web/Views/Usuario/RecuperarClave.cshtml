@@ -1,0 +1,50 @@
+﻿@{
+    ViewData["Title"] = "Recuperar Clave";
+    Layout = null;
+}
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>FODUN - Recuperar Clave</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <style>
+        body { background-color: #8B0000; }
+        .box { background: white; border-radius: 8px; padding: 30px; margin-top: 80px; }
+        .btn-fodun { background-color: #8B0000; color: white; }
+        .titulo { color: #8B0000; font-weight: bold; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-md-4">
+            <div class="box shadow">
+                <div class="text-center mb-4">
+                    <h4 class="titulo">Recuperar Clave</h4>
+                    <p class="text-muted small">Ingrese su correo registrado</p>
+                </div>
+                @if (ViewBag.Error != null)
+                {
+                    <div class="alert alert-danger">@ViewBag.Error</div>
+                }
+                @if (TempData["Exito"] != null)
+                {
+                    <div class="alert alert-success">@TempData["Exito"]</div>
+                }
+                <form asp-action="RecuperarClave" method="post">
+                    <div class="mb-3">
+                        <label class="form-label">Correo Electronico</label>
+                        <input type="email" name="email" class="form-control" required />
+                    </div>
+                    <button type="submit" class="btn btn-fodun w-100">Enviar Instrucciones</button>
+                </form>
+                <div class="text-center mt-3">
+                    <a href="/Usuario/Login" class="text-muted small">Volver al Login</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

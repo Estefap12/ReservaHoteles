@@ -1,0 +1,94 @@
+﻿@model FODUN.Entities.Reserva
+@{
+    ViewData["Title"] = "Detalle Reserva";
+}
+
+<div class="container mt-4">
+    <h4 style="color:#8B0000;">Detalle de Reserva #@Model.ReservaId</h4>
+    <hr />
+
+    @if (TempData["Exito"] != null)
+    {
+        <div class="alert alert-success">@TempData["Exito"]</div>
+    }
+
+    <div class="row">
+        <div class="col-md-6">
+            <div class="card mb-3">
+                <div class="card-header" style="background-color:#8B0000; color:white;">
+                    Información de la Reserva
+                </div>
+                <div class="card-body">
+                    <p><strong>Sede:</strong> @Model.Sede?.Nombre</p>
+                    <p><strong>Estado:</strong> @Model.EstadoReserva?.Nombre</p>
+                    <p><strong>Fecha Reserva:</strong> @Model.FechaReserva.ToString("dd/MM/yyyy")</p>
+                    <p><strong>Fecha Llegada:</strong> @Model.FechaLlegada.ToString("dd/MM/yyyy")</p>
+                    <p><strong>Fecha Salida:</strong> @Model.FechaSalida.ToString("dd/MM/yyyy")</p>
+                    <p><strong>Personas:</strong> @Model.NumPersonas</p>
+                    <p><strong>Habitaciones:</strong> @Model.NumHabitaciones</p>
+                    <p><strong>Lavandería:</strong> @(Model.SolicitudLavanderia ? "Sí" : "No")</p>
+                    <p><strong>Observaciones:</strong> @Model.Observaciones</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card mb-3">
+                <div class="card-header" style="background-color:#8B0000; color:white;">
+                    Resumen de Pago
+                </div>
+                <div class="card-body">
+                    <p><strong>Días Ordinarios:</strong> @Model.DiasOrdinarios</p>
+                    <p><strong>Días Especiales:</strong> @Model.DiasEspeciales</p>
+                    <p><strong>Valor Habitaciones:</strong> $@Model.ValorHabitaciones.ToString("N0")</p>
+                    <p><strong>Valor Lavandería:</strong> $@Model.ValorLavanderia.ToString("N0")</p>
+                    <hr />
+                    <h5><strong>Valor Total: $@Model.ValorTotal.ToString("N0")</strong></h5>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    @if (Model.Detalles != null && Model.Detalles.Any())
+    {
+        <div class="card mb-3">
+            <div class="card-header" style="background-color:#8B0000; color:white;">
+                Alojamientos Reservados
+            </div>
+            <div class="card-body">
+                <table class="table table-bordered">
+                    <thead>
+                        <tr>
+                            <th>Alojamiento</th>
+                            <th>Fecha Llegada</th>
+                            <th>Fecha Salida</th>
+                            <th>Noches</th>
+                            <th>Valor Noche</th>
+                            <th>Subtotal</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var detalle in Model.Detalles)
+                        {
+                            <tr>
+                                <td>@detalle.Alojamiento?.Numero</td>
+                                <td>@detalle.FechaLlegada.ToString("dd/MM/yyyy")</td>
+                                <td>@detalle.FechaSalida.ToString("dd/MM/yyyy")</td>
+                                <td>@detalle.NumNoches</td>
+                                <td>$@detalle.ValorNoche.ToString("N0")</td>
+                                <td>$@detalle.SubTotal.ToString("N0")</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    }
+
+    <div class="text-end">
+        <a href="/Reserva/MisReservas" class="btn btn-secondary me-2">Mis Reservas</a>
+        <a href="/Sede/Index" class="btn" style="background-color:#8B0000; color:white;">
+            Volver al Inicio
+        </a>
+    </div>
+</div>

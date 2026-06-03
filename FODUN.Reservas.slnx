@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="FODUN.BLL/FODUN.BLL.csproj" />
+  <Project Path="FODUN.DAL/FODUN.DAL.csproj" />
+  <Project Path="FODUN.Entities/FODUN.Entities.csproj" />
+  <Project Path="FODUN.Web/FODUN.Web.csproj" />
+</Solution>

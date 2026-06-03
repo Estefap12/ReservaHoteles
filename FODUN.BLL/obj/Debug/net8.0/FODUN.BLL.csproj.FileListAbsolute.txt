@@ -1,0 +1,17 @@
+C:\Users\estef\source\repos\FODUN.Reservas\FODUN.BLL\bin\Debug\net8.0\FODUN.BLL.deps.json
+C:\Users\estef\source\repos\FODUN.Reservas\FODUN.BLL\bin\Debug\net8.0\FODUN.BLL.dll
+C:\Users\estef\source\repos\FODUN.Reservas\FODUN.BLL\bin\Debug\net8.0\FODUN.BLL.pdb
+C:\Users\estef\source\repos\FODUN.Reservas\FODUN.BLL\bin\Debug\net8.0\FODUN.DAL.dll
+C:\Users\estef\source\repos\FODUN.Reservas\FODUN.BLL\bin\Debug\net8.0\FODUN.Entities.dll
+C:\Users\estef\source\repos\FODUN.Reservas\FODUN.BLL\bin\Debug\net8.0\FODUN.DAL.pdb
+C:\Users\estef\source\repos\FODUN.Reservas\FODUN.BLL\bin\Debug\net8.0\FODUN.Entities.pdb
+C:\Users\estef\source\repos\FODUN.Reservas\FODUN.BLL\obj\Debug\net8.0\FODUN.BLL.csproj.AssemblyReference.cache
+C:\Users\estef\source\repos\FODUN.Reservas\FODUN.BLL\obj\Debug\net8.0\FODUN.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\estef\source\repos\FODUN.Reservas\FODUN.BLL\obj\Debug\net8.0\FODUN.BLL.AssemblyInfoInputs.cache
+C:\Users\estef\source\repos\FODUN.Reservas\FODUN.BLL\obj\Debug\net8.0\FODUN.BLL.AssemblyInfo.cs
+C:\Users\estef\source\repos\FODUN.Reservas\FODUN.BLL\obj\Debug\net8.0\FODUN.BLL.csproj.CoreCompileInputs.cache
+C:\Users\estef\source\repos\FODUN.Reservas\FODUN.BLL\obj\Debug\net8.0\FODUN.BLL.csproj.Up2Date
+C:\Users\estef\source\repos\FODUN.Reservas\FODUN.BLL\obj\Debug\net8.0\FODUN.BLL.dll
+C:\Users\estef\source\repos\FODUN.Reservas\FODUN.BLL\obj\Debug\net8.0\refint\FODUN.BLL.dll
+C:\Users\estef\source\repos\FODUN.Reservas\FODUN.BLL\obj\Debug\net8.0\FODUN.BLL.pdb
+C:\Users\estef\source\repos\FODUN.Reservas\FODUN.BLL\obj\Debug\net8.0\ref\FODUN.BLL.dll

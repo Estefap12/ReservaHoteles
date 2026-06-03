@@ -1,0 +1,89 @@
+﻿@model List<FODUN.Entities.DTOs.DisponibilidadDTO>
+@{
+    ViewData["Title"] = "Disponibilidad";
+}
+<div class="container mt-4">
+    <h4 style="color:#8B0000;">Habitaciones / Alojamientos Disponibles</h4>
+    <hr />
+
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger">@TempData["Error"]</div>
+    }
+
+    <form asp-controller="Reserva" asp-action="Crear" method="post">
+        @Html.AntiForgeryToken()
+        <input type="hidden" name="SedeId" value="@ViewBag.SedeId" />
+        <input type="hidden" name="NumPersonas" value="@ViewBag.NumPersonas" />
+        <input type="hidden" name="fechaInicio"
+               value="@(((DateTime)ViewBag.FechaInicio).ToString("yyyy-MM-dd"))" />
+        <input type="hidden" name="fechaFin"
+               value="@(((DateTime)ViewBag.FechaFin).ToString("yyyy-MM-dd"))" />
+
+        <table class="table table-bordered">
+            <thead style="background-color:#8B0000; color:white;">
+                <tr>
+                    <th>Alojamiento</th>
+                    <th>Descripción</th>
+                    <th>Capacidad</th>
+                    <th>Disponible</th>
+                    <th>Reservar</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr class="@(item.Disponible == 1 ? "" : "table-secondary text-muted")">
+                        <td>@item.Alojamiento</td>
+                        <td>@item.Descripcion</td>
+                        <td>@item.Capacidad personas</td>
+                        <td>
+                            @if (item.Disponible == 1)
+                            {
+                                <span class="text-success fw-bold">✔ Disponible</span>
+                            }
+                            else
+                            {
+                                <span class="text-danger fw-bold">✘ Ocupado</span>
+                            }
+                        </td>
+                        <td>
+                            @if (item.Disponible == 1)
+                            {
+                                <input type="checkbox" name="alojamientosSeleccionados"
+                                       value="@item.AlojamientoId" />
+                            }
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+
+        <div class="row mt-3">
+            <div class="col-md-4">
+                <label class="form-label">Número de Habitaciones</label>
+                <input type="number" name="numHabitaciones" class="form-control"
+                       min="1" value="1" required />
+            </div>
+            <div class="col-md-4">
+                <label class="form-label">¿Solicitar Lavandería?</label>
+                <div class="form-check mt-2">
+                    <input type="checkbox" name="conLavanderia"
+                           class="form-check-input" value="true" id="chkLavanderia" />
+                    <label class="form-check-label" for="chkLavanderia">Sí</label>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <label class="form-label">Observaciones</label>
+                <textarea name="Observaciones" class="form-control" rows="2"></textarea>
+            </div>
+        </div>
+
+        <div class="text-end mt-3">
+            <a href="/Sede/Index" class="btn btn-secondary me-2">← Volver</a>
+            <button type="submit" class="btn" style="background-color:#8B0000; color:white;">
+                Confirmar Reserva
+            </button>
+        </div>
+    </form>
+</div>

@@ -1,0 +1,600 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|solutionrelative:fodun.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78A11EB-CE8B-FDE7-D60E-9304CE5D5B1F}|FODUN.BLL\\FODUN.BLL.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.bll\\services\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F78A11EB-CE8B-FDE7-D60E-9304CE5D5B1F}|FODUN.BLL\\FODUN.BLL.csproj|solutionrelative:fodun.bll\\services\\usuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78A11EB-CE8B-FDE7-D60E-9304CE5D5B1F}|FODUN.BLL\\FODUN.BLL.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.bll\\services\\iusuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F78A11EB-CE8B-FDE7-D60E-9304CE5D5B1F}|FODUN.BLL\\FODUN.BLL.csproj|solutionrelative:fodun.bll\\services\\iusuarioservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|solutionrelative:fodun.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.web\\views\\usuario\\nuevaclave.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|solutionrelative:fodun.web\\views\\usuario\\nuevaclave.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.web\\views\\usuario\\recuperarclave.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|solutionrelative:fodun.web\\views\\usuario\\recuperarclave.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15C9E636-4200-607E-D141-41D90383837D}|FODUN.Entities\\FODUN.Entities.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.entities\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15C9E636-4200-607E-D141-41D90383837D}|FODUN.Entities\\FODUN.Entities.csproj|solutionrelative:fodun.entities\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D90882DE-ABB1-4FC8-09F3-FC3E95633372}|FODUN.DAL\\FODUN.DAL.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.dal\\repositories\\reservarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D90882DE-ABB1-4FC8-09F3-FC3E95633372}|FODUN.DAL\\FODUN.DAL.csproj|solutionrelative:fodun.dal\\repositories\\reservarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.web\\views\\sede\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|solutionrelative:fodun.web\\views\\sede\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.web\\controllers\\reservacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|solutionrelative:fodun.web\\controllers\\reservacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.web\\views\\sede\\disponibilidad.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|solutionrelative:fodun.web\\views\\sede\\disponibilidad.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.web\\views\\reserva\\detalle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|solutionrelative:fodun.web\\views\\reserva\\detalle.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15C9E636-4200-607E-D141-41D90383837D}|FODUN.Entities\\FODUN.Entities.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.entities\\detallereserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15C9E636-4200-607E-D141-41D90383837D}|FODUN.Entities\\FODUN.Entities.csproj|solutionrelative:fodun.entities\\detallereserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15C9E636-4200-607E-D141-41D90383837D}|FODUN.Entities\\FODUN.Entities.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.entities\\estadoreserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15C9E636-4200-607E-D141-41D90383837D}|FODUN.Entities\\FODUN.Entities.csproj|solutionrelative:fodun.entities\\estadoreserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15C9E636-4200-607E-D141-41D90383837D}|FODUN.Entities\\FODUN.Entities.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.entities\\reservas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15C9E636-4200-607E-D141-41D90383837D}|FODUN.Entities\\FODUN.Entities.csproj|solutionrelative:fodun.entities\\reservas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15C9E636-4200-607E-D141-41D90383837D}|FODUN.Entities\\FODUN.Entities.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.entities\\dtos\\disponibilidaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15C9E636-4200-607E-D141-41D90383837D}|FODUN.Entities\\FODUN.Entities.csproj|solutionrelative:fodun.entities\\dtos\\disponibilidaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15C9E636-4200-607E-D141-41D90383837D}|FODUN.Entities\\FODUN.Entities.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.entities\\alojamiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15C9E636-4200-607E-D141-41D90383837D}|FODUN.Entities\\FODUN.Entities.csproj|solutionrelative:fodun.entities\\alojamiento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15C9E636-4200-607E-D141-41D90383837D}|FODUN.Entities\\FODUN.Entities.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.entities\\tiposede.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15C9E636-4200-607E-D141-41D90383837D}|FODUN.Entities\\FODUN.Entities.csproj|solutionrelative:fodun.entities\\tiposede.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15C9E636-4200-607E-D141-41D90383837D}|FODUN.Entities\\FODUN.Entities.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.entities\\sede.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15C9E636-4200-607E-D141-41D90383837D}|FODUN.Entities\\FODUN.Entities.csproj|solutionrelative:fodun.entities\\sede.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D90882DE-ABB1-4FC8-09F3-FC3E95633372}|FODUN.DAL\\FODUN.DAL.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.dal\\context\\fodundbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D90882DE-ABB1-4FC8-09F3-FC3E95633372}|FODUN.DAL\\FODUN.DAL.csproj|solutionrelative:fodun.dal\\context\\fodundbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D90882DE-ABB1-4FC8-09F3-FC3E95633372}|FODUN.DAL\\FODUN.DAL.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.dal\\repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D90882DE-ABB1-4FC8-09F3-FC3E95633372}|FODUN.DAL\\FODUN.DAL.csproj|solutionrelative:fodun.dal\\repositories\\usuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.web\\views\\usuario\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|solutionrelative:fodun.web\\views\\usuario\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|solutionrelative:fodun.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.web\\views\\usuario\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|solutionrelative:fodun.web\\views\\usuario\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|solutionrelative:fodun.web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.web\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|solutionrelative:fodun.web\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.web\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|solutionrelative:fodun.web\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.web\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|solutionrelative:fodun.web\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|solutionrelative:fodun.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.web\\views\\reserva\\misreservas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|solutionrelative:fodun.web\\views\\reserva\\misreservas.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.web\\views\\usuario\\registro.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|solutionrelative:fodun.web\\views\\usuario\\registro.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.web\\controllers\\sedecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D9F849D4-1597-854A-05C9-2785AA72DEA6}|FODUN.Web\\FODUN.Web.csproj|solutionrelative:fodun.web\\controllers\\sedecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D90882DE-ABB1-4FC8-09F3-FC3E95633372}|FODUN.DAL\\FODUN.DAL.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.dal\\repositories\\iusuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D90882DE-ABB1-4FC8-09F3-FC3E95633372}|FODUN.DAL\\FODUN.DAL.csproj|solutionrelative:fodun.dal\\repositories\\iusuariorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F78A11EB-CE8B-FDE7-D60E-9304CE5D5B1F}|FODUN.BLL\\FODUN.BLL.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.bll\\services\\ireservaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F78A11EB-CE8B-FDE7-D60E-9304CE5D5B1F}|FODUN.BLL\\FODUN.BLL.csproj|solutionrelative:fodun.bll\\services\\ireservaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15C9E636-4200-607E-D141-41D90383837D}|FODUN.Entities\\FODUN.Entities.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.entities\\dtos\\calculotarifadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15C9E636-4200-607E-D141-41D90383837D}|FODUN.Entities\\FODUN.Entities.csproj|solutionrelative:fodun.entities\\dtos\\calculotarifadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15C9E636-4200-607E-D141-41D90383837D}|FODUN.Entities\\FODUN.Entities.csproj|c:\\users\\estef\\source\\repos\\fodun.reservas\\fodun.entities\\dtos\\tarifadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15C9E636-4200-607E-D141-41D90383837D}|FODUN.Entities\\FODUN.Entities.csproj|solutionrelative:fodun.entities\\dtos\\tarifadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IUsuarioService.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.BLL\\Services\\IUsuarioService.cs",
+              "RelativeDocumentMoniker": "FODUN.BLL\\Services\\IUsuarioService.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.BLL\\Services\\IUsuarioService.cs",
+              "RelativeToolTip": "FODUN.BLL\\Services\\IUsuarioService.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAqwAsAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T20:47:29.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UsuarioService.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.BLL\\Services\\UsuarioService.cs",
+              "RelativeDocumentMoniker": "FODUN.BLL\\Services\\UsuarioService.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.BLL\\Services\\UsuarioService.cs",
+              "RelativeToolTip": "FODUN.BLL\\Services\\UsuarioService.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAkwEMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T20:13:54.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "FODUN.Web\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "FODUN.Web\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAUwIsAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T19:16:41.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "FODUN.Web\\appsettings.json",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\appsettings.json",
+              "RelativeToolTip": "FODUN.Web\\appsettings.json",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABIAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-18T19:01:59.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RecuperarClave.cshtml",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Views\\Usuario\\RecuperarClave.cshtml",
+              "RelativeDocumentMoniker": "FODUN.Web\\Views\\Usuario\\RecuperarClave.cshtml",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Views\\Usuario\\RecuperarClave.cshtml",
+              "RelativeToolTip": "FODUN.Web\\Views\\Usuario\\RecuperarClave.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAswDEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-20T19:23:45.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "NuevaClave.cshtml",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Views\\Usuario\\NuevaClave.cshtml",
+              "RelativeDocumentMoniker": "FODUN.Web\\Views\\Usuario\\NuevaClave.cshtml",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Views\\Usuario\\NuevaClave.cshtml",
+              "RelativeToolTip": "FODUN.Web\\Views\\Usuario\\NuevaClave.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAAAAAQwDcAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-20T19:24:51.869Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ReservaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.DAL\\Repositories\\ReservaRepository.cs",
+              "RelativeDocumentMoniker": "FODUN.DAL\\Repositories\\ReservaRepository.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.DAL\\Repositories\\ReservaRepository.cs",
+              "RelativeToolTip": "FODUN.DAL\\Repositories\\ReservaRepository.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAUwHwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T04:52:00.077Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Detalle.cshtml",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Views\\Reserva\\Detalle.cshtml",
+              "RelativeDocumentMoniker": "FODUN.Web\\Views\\Reserva\\Detalle.cshtml",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Views\\Reserva\\Detalle.cshtml",
+              "RelativeToolTip": "FODUN.Web\\Views\\Reserva\\Detalle.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAF0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-20T04:20:02.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ReservaController.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Controllers\\ReservaController.cs",
+              "RelativeDocumentMoniker": "FODUN.Web\\Controllers\\ReservaController.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Controllers\\ReservaController.cs",
+              "RelativeToolTip": "FODUN.Web\\Controllers\\ReservaController.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAAwHoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T19:18:33.771Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Entities\\Usuario.cs",
+              "RelativeDocumentMoniker": "FODUN.Entities\\Usuario.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Entities\\Usuario.cs",
+              "RelativeToolTip": "FODUN.Entities\\Usuario.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAzwBkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T22:05:50.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Disponibilidad.cshtml",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Views\\Sede\\Disponibilidad.cshtml",
+              "RelativeDocumentMoniker": "FODUN.Web\\Views\\Sede\\Disponibilidad.cshtml",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Views\\Sede\\Disponibilidad.cshtml",
+              "RelativeToolTip": "FODUN.Web\\Views\\Sede\\Disponibilidad.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-18T19:37:29.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Views\\Sede\\Index.cshtml",
+              "RelativeDocumentMoniker": "FODUN.Web\\Views\\Sede\\Index.cshtml",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Views\\Sede\\Index.cshtml",
+              "RelativeToolTip": "FODUN.Web\\Views\\Sede\\Index.cshtml",
+              "ViewState": "AgIAADgAAAAAAAAAAAAQwE8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-18T19:37:00.905Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DetalleReserva.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Entities\\DetalleReserva.cs",
+              "RelativeDocumentMoniker": "FODUN.Entities\\DetalleReserva.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Entities\\DetalleReserva.cs",
+              "RelativeToolTip": "FODUN.Entities\\DetalleReserva.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T04:15:41.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EstadoReserva.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Entities\\EstadoReserva.cs",
+              "RelativeDocumentMoniker": "FODUN.Entities\\EstadoReserva.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Entities\\EstadoReserva.cs",
+              "RelativeToolTip": "FODUN.Entities\\EstadoReserva.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T04:15:16.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Reservas.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Entities\\Reservas.cs",
+              "RelativeDocumentMoniker": "FODUN.Entities\\Reservas.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Entities\\Reservas.cs",
+              "RelativeToolTip": "FODUN.Entities\\Reservas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T23:47:18.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DisponibilidadDTO.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Entities\\DTOs\\DisponibilidadDTO.cs",
+              "RelativeDocumentMoniker": "FODUN.Entities\\DTOs\\DisponibilidadDTO.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Entities\\DTOs\\DisponibilidadDTO.cs",
+              "RelativeToolTip": "FODUN.Entities\\DTOs\\DisponibilidadDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T22:08:21.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Alojamiento.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Entities\\Alojamiento.cs",
+              "RelativeDocumentMoniker": "FODUN.Entities\\Alojamiento.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Entities\\Alojamiento.cs",
+              "RelativeToolTip": "FODUN.Entities\\Alojamiento.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwBMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T22:05:22.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TipoSede.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Entities\\TipoSede.cs",
+              "RelativeDocumentMoniker": "FODUN.Entities\\TipoSede.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Entities\\TipoSede.cs",
+              "RelativeToolTip": "FODUN.Entities\\TipoSede.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T22:04:08.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Sede.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Entities\\Sede.cs",
+              "RelativeDocumentMoniker": "FODUN.Entities\\Sede.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Entities\\Sede.cs",
+              "RelativeToolTip": "FODUN.Entities\\Sede.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T22:03:25.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FodunDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.DAL\\Context\\FodunDbContext.cs",
+              "RelativeDocumentMoniker": "FODUN.DAL\\Context\\FodunDbContext.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.DAL\\Context\\FodunDbContext.cs",
+              "RelativeToolTip": "FODUN.DAL\\Context\\FodunDbContext.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAuwF0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T23:16:58.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Views\\Usuario\\Login.cshtml",
+              "RelativeDocumentMoniker": "FODUN.Web\\Views\\Usuario\\Login.cshtml",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Views\\Usuario\\Login.cshtml",
+              "RelativeToolTip": "FODUN.Web\\Views\\Usuario\\Login.cshtml",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAYwFIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-18T19:29:55.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Program.cs",
+              "RelativeDocumentMoniker": "FODUN.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Program.cs",
+              "RelativeToolTip": "FODUN.Web\\Program.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAYwDAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T19:01:19.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.DAL\\Repositories\\UsuarioRepository.cs",
+              "RelativeDocumentMoniker": "FODUN.DAL\\Repositories\\UsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.DAL\\Repositories\\UsuarioRepository.cs",
+              "RelativeToolTip": "FODUN.DAL\\Repositories\\UsuarioRepository.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAxwEgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T18:50:14.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Views\\Usuario\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "FODUN.Web\\Views\\Usuario\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Views\\Usuario\\Login.cshtml.cs",
+              "RelativeToolTip": "FODUN.Web\\Views\\Usuario\\Login.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T19:52:31.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "FODUN.Web\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "FODUN.Web\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-18T19:40:46.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "FODUN.Web\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "FODUN.Web\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-18T19:41:13.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "FODUN.Web\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Properties\\launchSettings.json",
+              "RelativeToolTip": "FODUN.Web\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-19T19:25:01.444Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "FODUN.Web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "FODUN.Web\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-18T19:39:56.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "FODUN.Web\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "FODUN.Web\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAUwAkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-19T19:17:03.743Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "MisReservas.cshtml",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Views\\Reserva\\MisReservas.cshtml",
+              "RelativeDocumentMoniker": "FODUN.Web\\Views\\Reserva\\MisReservas.cshtml",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Views\\Reserva\\MisReservas.cshtml",
+              "RelativeToolTip": "FODUN.Web\\Views\\Reserva\\MisReservas.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-18T19:37:58.31Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Registro.cshtml",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Views\\Usuario\\Registro.cshtml",
+              "RelativeDocumentMoniker": "FODUN.Web\\Views\\Usuario\\Registro.cshtml",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Views\\Usuario\\Registro.cshtml",
+              "RelativeToolTip": "FODUN.Web\\Views\\Usuario\\Registro.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-18T19:36:16.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "SedeController.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Controllers\\SedeController.cs",
+              "RelativeDocumentMoniker": "FODUN.Web\\Controllers\\SedeController.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Web\\Controllers\\SedeController.cs",
+              "RelativeToolTip": "FODUN.Web\\Controllers\\SedeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T19:18:06.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "IUsuarioRepository.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.DAL\\Repositories\\IUsuarioRepository.cs",
+              "RelativeDocumentMoniker": "FODUN.DAL\\Repositories\\IUsuarioRepository.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.DAL\\Repositories\\IUsuarioRepository.cs",
+              "RelativeToolTip": "FODUN.DAL\\Repositories\\IUsuarioRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T18:49:41.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "IReservaService.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.BLL\\Services\\IReservaService.cs",
+              "RelativeDocumentMoniker": "FODUN.BLL\\Services\\IReservaService.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.BLL\\Services\\IReservaService.cs",
+              "RelativeToolTip": "FODUN.BLL\\Services\\IReservaService.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-18T18:37:59.996Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CalculoTarifaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Entities\\DTOs\\CalculoTarifaDTO.cs",
+              "RelativeDocumentMoniker": "FODUN.Entities\\DTOs\\CalculoTarifaDTO.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Entities\\DTOs\\CalculoTarifaDTO.cs",
+              "RelativeToolTip": "FODUN.Entities\\DTOs\\CalculoTarifaDTO.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA6wBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T22:09:10.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "TarifaDTO.cs",
+              "DocumentMoniker": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Entities\\DTOs\\TarifaDTO.cs",
+              "RelativeDocumentMoniker": "FODUN.Entities\\DTOs\\TarifaDTO.cs",
+              "ToolTip": "C:\\Users\\estef\\source\\repos\\FODUN.Reservas\\FODUN.Entities\\DTOs\\TarifaDTO.cs",
+              "RelativeToolTip": "FODUN.Entities\\DTOs\\TarifaDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T22:08:44.905Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

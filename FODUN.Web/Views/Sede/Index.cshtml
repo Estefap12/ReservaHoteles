@@ -1,0 +1,80 @@
+﻿@model List<FODUN.Entities.Sede>
+@{
+    ViewData["Title"] = "Sedes Recreativas y Apartamentos";
+}
+<div class="container mt-4">
+    <h4 style="color:#8B0000; font-weight:bold;">Sedes Recreativas y Apartamentos</h4>
+    <hr />
+
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-danger">@TempData["Error"]</div>
+    }
+    @if (TempData["Exito"] != null)
+    {
+        <div class="alert alert-success">@TempData["Exito"]</div>
+    }
+
+    <div class="card mb-4">
+        <div class="card-header" style="background-color:#8B0000; color:white;">
+            Buscar Disponibilidad
+        </div>
+        <div class="card-body">
+            <div class="row">
+                <div class="col-md-3">
+                    <label>Fecha Llegada</label>
+                    <input type="date" id="fechaInicio" class="form-control" />
+                </div>
+                <div class="col-md-3">
+                    <label>Fecha Salida</label>
+                    <input type="date" id="fechaFin" class="form-control" />
+                </div>
+                <div class="col-md-2">
+                    <label>Personas</label>
+                    <input type="number" id="numPersonas" class="form-control" value="1" min="1" />
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <table class="table table-bordered">
+        <thead style="background-color:#8B0000; color:white;">
+            <tr>
+                <th>Nombre</th>
+                <th>Descripción</th>
+                <th>Tipo</th>
+                <th>Ubicación</th>
+                <th>Seleccionar</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var sede in Model)
+            {
+                <tr>
+                    <td>@sede.Nombre</td>
+                    <td>@sede.Descripcion</td>
+                    <td>@sede.TipoSede?.Nombre</td>
+                    <td>@sede.Ubicacion</td>
+                    <td>
+                        <button onclick="verDisponibilidad(@sede.SedeId)"
+                                class="btn btn-sm"
+                                style="background-color:#8B0000; color:white;">
+                            Seleccionar
+                        </button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
+<script>
+    function verDisponibilidad(sedeId) {
+        var fi = document.getElementById('fechaInicio').value;
+        var ff = document.getElementById('fechaFin').value;
+        var np = document.getElementById('numPersonas').value;
+        if (!fi || !ff) { alert('Seleccione las fechas'); return; }
+        window.location.href = '/Sede/Disponibilidad?sedeId=' + sedeId +
+            '&fechaInicio=' + fi + '&fechaFin=' + ff + '&numPersonas=' + np;
+    }
+</script>

@@ -1,0 +1,49 @@
+﻿@model List<FODUN.Entities.Reserva>
+@{
+    ViewData["Title"] = "Mis Reservas";
+}
+<div class="container mt-4">
+    <h4 style="color:#8B0000; font-weight:bold;">Mis Reservas</h4>
+    <hr />
+
+    @if (TempData["Exito"] != null)
+    {
+        <div class="alert alert-success">@TempData["Exito"]</div>
+    }
+
+    <table class="table table-bordered">
+        <thead style="background-color:#8B0000; color:white;">
+            <tr>
+                <th>Lugar</th>
+                <th>Fecha Reserva</th>
+                <th>Fecha Llegada</th>
+                <th>Fecha Salida</th>
+                <th>Personas</th>
+                <th>Habitaciones</th>
+                <th>Valor Total</th>
+                <th>Estado</th>
+                <th>Detalle</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var r in Model)
+            {
+                <tr>
+                    <td>@r.Sede?.Nombre</td>
+                    <td>@r.FechaReserva.ToString("dd-MM-yyyy")</td>
+                    <td>@r.FechaLlegada.ToString("dd-MM-yyyy")</td>
+                    <td>@r.FechaSalida.ToString("dd-MM-yyyy")</td>
+                    <td>@r.NumPersonas</td>
+                    <td>@r.NumHabitaciones</td>
+                    <td>@r.ValorTotal.ToString("C0")</td>
+                    <td>@r.EstadoReserva?.Nombre</td>
+                    <td>
+                        <a href="/Reserva/Detalle/@r.ReservaId" class="btn btn-sm btn-outline-secondary">
+                            Ver
+                        </a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

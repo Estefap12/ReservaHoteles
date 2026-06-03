@@ -1,0 +1,59 @@
+﻿@{
+    ViewData["Title"] = "Nueva Clave";
+    Layout = null;
+}
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>FODUN - Nueva Clave</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <style>
+            body {
+                background-color: #8B0000;
+            }
+
+            .box {
+                background: white;
+                border-radius: 8px;
+                padding: 30px;
+                margin-top: 80px;
+            }
+
+            .btn-fodun {
+                background-color: #8B0000;
+                color: white;
+            }
+
+            .titulo {
+                color: #8B0000;
+                font-weight: bold;
+            }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-4">
+                <div class="box shadow">
+                    <div class="text-center mb-4">
+                        <h4 class="titulo">Establecer Nueva Clave</h4>
+                    </div>
+                    @if (ViewBag.Error != null)
+                    {
+                        <div class="alert alert-danger">@ViewBag.Error</div>
+                    }
+                    <form asp-action="NuevaClave" method="post">
+                        <input type="hidden" name="token" value="@ViewBag.Token" />
+                        <div class="mb-3">
+                            <label class="form-label">Nueva Clave (4 numeros)</label>
+                            <input type="password" name="nuevaClave" maxlength="4" class="form-control" required />
+                        </div>
+                        <button type="submit" class="btn btn-fodun w-100">Guardar Nueva Clave</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

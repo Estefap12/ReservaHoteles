@@ -1,0 +1,11 @@
+C:\Users\estef\source\repos\FODUN.Reservas\FODUN.Entities\bin\Debug\net8.0\FODUN.Entities.deps.json
+C:\Users\estef\source\repos\FODUN.Reservas\FODUN.Entities\bin\Debug\net8.0\FODUN.Entities.dll
+C:\Users\estef\source\repos\FODUN.Reservas\FODUN.Entities\bin\Debug\net8.0\FODUN.Entities.pdb
+C:\Users\estef\source\repos\FODUN.Reservas\FODUN.Entities\obj\Debug\net8.0\FODUN.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\estef\source\repos\FODUN.Reservas\FODUN.Entities\obj\Debug\net8.0\FODUN.Entities.AssemblyInfoInputs.cache
+C:\Users\estef\source\repos\FODUN.Reservas\FODUN.Entities\obj\Debug\net8.0\FODUN.Entities.AssemblyInfo.cs
+C:\Users\estef\source\repos\FODUN.Reservas\FODUN.Entities\obj\Debug\net8.0\FODUN.Entities.csproj.CoreCompileInputs.cache
+C:\Users\estef\source\repos\FODUN.Reservas\FODUN.Entities\obj\Debug\net8.0\FODUN.Entities.dll
+C:\Users\estef\source\repos\FODUN.Reservas\FODUN.Entities\obj\Debug\net8.0\refint\FODUN.Entities.dll
+C:\Users\estef\source\repos\FODUN.Reservas\FODUN.Entities\obj\Debug\net8.0\FODUN.Entities.pdb
+C:\Users\estef\source\repos\FODUN.Reservas\FODUN.Entities\obj\Debug\net8.0\ref\FODUN.Entities.dll
